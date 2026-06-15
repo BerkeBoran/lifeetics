@@ -76,4 +76,4 @@ The system runs on a VPS with Docker Compose, behind an Nginx reverse proxy that
 
 Lifeetics started as a project I built during my backend internship at **TechNarts**. I deployed it and demoed it on the last day of the internship, and I've continued developing it on my own since then. The backend, AI integration and deployment are my work.
 
-**Berke Boran** · [GitHub](https://github.com/BerkeBoran) · [LinkedIn](https://www.linkedin.com/in/berke-boran-a7a140280/)
+**Berke Boran** · [GitHub](https://github.com/BerkeBoran) · [LinkedIn](https://www.linkedin.com/in/berke-boran-b25496355/)
